@@ -1,0 +1,27 @@
+{
+  "name": "tickos-examples",
+  "version": "1.0.0",
+  "description": "Practical examples for Tickos SDK - Create tickets and send emails with Node.js",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "create-ticket": "node create-ticket.js",
+    "send-email": "node send-email.js"
+  },
+  "keywords": [
+    "tickos",
+    "sdk",
+    "examples",
+    "tickets",
+    "email",
+    "customer-support"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "tickos": "^1.0.3"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
